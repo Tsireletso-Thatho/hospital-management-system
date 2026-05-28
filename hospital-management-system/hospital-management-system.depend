@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1779950981 source:c:\users\tsireletso thatho\downloads\dsa end assessment\hospital-management-system\main.cpp
+	<iostream>
+	<string>
+	<ctime>
+	<cstdlib>
+	<cmath>
+	<iomanip>
+	<chrono>
+
